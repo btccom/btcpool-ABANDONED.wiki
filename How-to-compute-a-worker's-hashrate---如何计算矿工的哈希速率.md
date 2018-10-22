@@ -1,9 +1,9 @@
 From https://github.com/btccom/btcpool/issues/130
 
-### Q:
+## Q:
 How is possible to count hashrate of miners? I see in database only accepted/rejected shares. But as I know also share difficulty needed to count hashrate, insn't it?
 
-### A:
+## A:
 `accepted/rejected shares` themselves in database are the sum of all shares' difficulty in a period of time. So you just need the elapsed time to compute the hashrate. For Bitcoin, it is:
 ```
 hashrate (hash/s) = accepted_share * 4294967296 (hash) / elapsed_time (s)
@@ -58,3 +58,22 @@ hashrate = 1048576 * 1 / (60 * 60) = 291(hash/s)
 ----------------------
 
 The hash rate calculation method of DCR is exactly the same as Bitcoin.
+
+### Fields in the database
+
+The following fields in the database can be used to calculate the hash rate:
+
+```
+-- in `bpool_local_db`.`mining_workers`
+  `accept_1m` bigint(20) NOT NULL DEFAULT '0',
+  `accept_5m` bigint(20) NOT NULL DEFAULT '0',
+  `accept_15m` bigint(20) NOT NULL DEFAULT '0',
+  `reject_15m` bigint(20) NOT NULL DEFAULT '0',
+  `accept_1h` bigint(20) NOT NULL DEFAULT '0',
+  `reject_1h` bigint(20) NOT NULL DEFAULT '0',
+-- in `bpool_local_stats_db`.`stats_[pool|user|worker]_[hour|day]`
+  `share_accept` bigint(20) NOT NULL DEFAULT '0',
+  `share_reject` bigint(20) NOT NULL DEFAULT '0',
+```
+
+The value of these fields are the sum of the difficulty of shares over a period of time. The specific time period is reflected in the field name/table name.
