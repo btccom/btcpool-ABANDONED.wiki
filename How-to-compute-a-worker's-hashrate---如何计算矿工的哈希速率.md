@@ -63,7 +63,7 @@ The hash rate calculation method of DCR is exactly the same as Bitcoin.
 
 The following fields in the database can be used to calculate the hash rate:
 
-```
+```sql
 -- in `bpool_local_db`.`mining_workers`
   `accept_1m` bigint(20) NOT NULL DEFAULT '0',
   `accept_5m` bigint(20) NOT NULL DEFAULT '0',
@@ -71,6 +71,7 @@ The following fields in the database can be used to calculate the hash rate:
   `reject_15m` bigint(20) NOT NULL DEFAULT '0',
   `accept_1h` bigint(20) NOT NULL DEFAULT '0',
   `reject_1h` bigint(20) NOT NULL DEFAULT '0',
+
 -- in `bpool_local_stats_db`.`stats_[pool|user|worker]_[hour|day]`
   `share_accept` bigint(20) NOT NULL DEFAULT '0',
   `share_reject` bigint(20) NOT NULL DEFAULT '0',
