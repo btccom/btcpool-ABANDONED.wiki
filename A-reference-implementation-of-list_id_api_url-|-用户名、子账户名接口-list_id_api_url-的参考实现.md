@@ -48,3 +48,16 @@ Then put it in a httpd server and edit ```/work/btcpool/build/run_sserver/sserve
 ```list_id_api_url = "http://localhost/get-user-list.php";```
 
 Then you can mining for ```aaa```, ```bbb``` or ```xxx```, etc. Its id ```1```, ```2``` or ```3``` will be recorded to tables in ```bpool_local_stats_db``` as column ```puid``` .
+
+### How to quickly create a web server based on the script?
+You can use `PHP-CLI` to quickly create a web server. Suppose you are using Ubuntu or Debian:
+```
+mkdir -p /var/www/html
+cp get-user-list.php /var/www/html
+apt install php-cli
+php -S localhost:8000 -t /var/www/html
+```
+
+Then you can set `list_id_api_url ="http://localhost:8000/get-user-list.php"`.
+
+Note: the performance of PHP-CLI's web server is very poor, don't use it in a production environment.
