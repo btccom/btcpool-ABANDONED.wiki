@@ -54,3 +54,7 @@ A example for Ethereum:
 accept_1h = 1048576
 hashrate = 1048576 * 1 / (60 * 60) = 291(hash/s)
 ```
+
+----------------------
+
+The hash rate calculation method of DCR is exactly the same as Bitcoin.
