@@ -64,4 +64,5 @@ Note: the performance of PHP-CLI's web server is very poor, don't use it in a pr
 
 ## TODO
 zhCN: 添加当`USER_DEFINED_COINBASE`开启时，对`list_id_api_url`的说明。
+
 en:   Add a description of `list_id_api_url` when `USER_DEFINED_COINBASE` is defined.
