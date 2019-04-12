@@ -78,3 +78,10 @@ The following fields in the database can be used to calculate the hash rate:
 ```
 
 The value of these fields are the sum of the difficulty of shares over a period of time. The specific time period is reflected in the field name/table name.
+
+------------------------------
+
+A python version of BitsToTarget:
+```py
+bits=0x187fffff; exp=bits >> 24; base = bits & 0x00ffff; target = base * 2**(8*(exp-3)); print '%064x' % target
+```
