@@ -83,5 +83,9 @@ The value of these fields are the sum of the difficulty of shares over a period 
 
 A python version of BitsToTarget:
 ```py
-bits=0x187fffff; exp=bits >> 24; base = bits & 0x00ffff; target = base * 2**(8*(exp-3)); print '%064x' % target
+bits=0x187fffff
+exp=bits >> 24
+base = bits & 0x00ffff
+target = base * 2**(8*(exp-3))
+print '%064x' % target
 ```
