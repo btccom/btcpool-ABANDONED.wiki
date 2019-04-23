@@ -79,6 +79,23 @@ The following fields in the database can be used to calculate the hash rate:
 
 The value of these fields are the sum of the difficulty of shares over a period of time. The specific time period is reflected in the field name/table name.
 
+Hashrate Computing Table
+------------------------------
+
+
+`Hashrate = share_diff_sum * factor / time`
+
+| Blockchain | Algorithm | Diff 1 (bits) | Factor |
+| ---- | ---- | ---------- | -------- |
+| BTC/BCH/UBTC/SBTC | SHA256d | 0x1d00ffff | 2 ^ 32 |
+| ETH | Ethash | 0x2100ffff | 1 |
+| DCR | Blake256 | 0x1d00ffff | 2 ^ 32 |
+| LTC | Scrypt | 0x1f00ffff | 2 ^ 16 |
+| Grin | Cuckaroo29 | | 42 |
+|          | Cuckatoo31+ | | 42 |
+| ZCash | EquiHash (n=144, k=5) | 0x1f07ffff | 2 ^ 13 |
+| Beam | EquiHash (n=150, k=5) | | 1 |
+
 ------------------------------
 
 A python version of BitsToTarget:
