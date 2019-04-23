@@ -83,7 +83,10 @@ Hashrate Computing Table
 ------------------------------
 
 
-`Hashrate = share_diff_sum * factor / time`
+```
+hashrate = share_diff_sum * factor / time
+(hash/s) =   (non-unit)   * (hash) / (s)
+```
 
 | Blockchain | Algorithm | Diff 1 (bits) | Factor |
 | ---- | ---- | ---------- | -------- |
