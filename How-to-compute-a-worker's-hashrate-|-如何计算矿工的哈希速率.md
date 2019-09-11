@@ -105,7 +105,7 @@ A python version of BitsToTarget:
 ```py
 bits=0x187fffff
 exp=bits >> 24
-base = bits & 0x00ffff
+base = bits & 0x00ffffff
 target = base * 2**(8*(exp-3))
 print '%064x' % target
 ```
