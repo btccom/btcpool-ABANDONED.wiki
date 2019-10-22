@@ -45,7 +45,7 @@ cd librdkafka-0.9.1
 
 构建libzookeeper-mt
 ```
-yum install ant cppunit
+yum install ant cppunit-devel
 wget https://github.com/apache/zookeeper/archive/release-3.4.8.tar.gz
 tar xf release-3.4.8.tar.gz
 cd zookeeper-release-3.4.8
