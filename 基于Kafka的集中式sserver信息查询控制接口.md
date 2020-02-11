@@ -163,8 +163,6 @@ docker exec btc_kafka_1 /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-ser
 {...,"filter":{"server_id":{"2":true,"3":true,...}},...}
 ```
 
-目前还不支持否定过滤器（排除特定sserver），正式上线前考虑添加。
-
 否定模式，排除指定的`server_id`，其他`sserver`会对操作做出响应：
 ```
 {...,"filter":{"exclusion":true,"server_id":{"2":true,"3":true,...}},...}
