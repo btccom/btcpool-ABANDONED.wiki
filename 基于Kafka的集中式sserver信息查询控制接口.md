@@ -1,9 +1,13 @@
 ## `sserver`新增配置
 `sserver`新增了以下配置：
 ```
-    -e 'management_kafka_brokers=kafka-bcc:9092' \
-    -e 'management_controller_topic=BtcManController' \
-    -e 'management_processor_topic=BtcManProcessor' \
+management = { 
+ enabled = true; # default: true 
+ kafka_brokers = "kafka:9092"; # "10.0.0.1:9092,10.0.0.2:9092,..." 
+ controller_topic = "BtcManController"; 
+ processor_topic = "BtcManProcessor"; 
+ auto_switch_chain = false; 
+}; 
 ```
 
 其中，`management_controller_topic`用于发送控制指令，`management_processor_topic`用于接收处理结果。
