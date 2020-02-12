@@ -3,7 +3,7 @@
 ```
 management = { 
  enabled = true; # default: true 
- kafka_brokers = "kafka:9092"; # "10.0.0.1:9092,10.0.0.2:9092,..." 
+ kafka_brokers = "kafka:9092";
  controller_topic = "BtcManController"; 
  processor_topic = "BtcManProcessor"; 
  auto_switch_chain = false; 
