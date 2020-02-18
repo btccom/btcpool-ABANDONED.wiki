@@ -295,7 +295,7 @@ docker exec btc_kafka_1 /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-ser
 ### 机枪切换响应
 由`sserver`在收到切换请求并实际完成切换后发送到`management_processor_topic`。注意，如果实际币种没有变化（比如切换前后均为BTC），或者该sserver没有机枪用户，则不会有响应。
 
-和一键切换的兼容性：只有当前币种为"auto"的用户会被切到新币种，当前币种为"btc"等具体币种的用户不会切换。
+和一键切换的兼容性：只有[当前币种为"auto"](https://github.com/btccom/btcpool-go-modules/blob/master/userChainAPIServer/README.md#%E8%BF%90%E8%A1%8C-1)的用户会被切到新币种，当前币种为"btc"等具体币种的用户不会切换。
 
 实际是单行，这里美化了一下：
 ```
