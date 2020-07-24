@@ -50,8 +50,8 @@ docker exec -it btc_kafka_1 /opt/kafka/bin/kafka-console-producer.sh --broker-li
 docker exec btc_kafka_1 /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server kafka:9092 --topic BtcManProcessor
 
 # “交互式控制台”
-broker="kafka:9092";
-docker exec btc_kafka_1 /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server "$broker" --topic BtcManProcessor &;
+broker="kafka:9092"
+docker exec btc_kafka_1 /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server "$broker" --topic BtcManProcessor &
 docker exec -it btc_kafka_1 /opt/kafka/bin/kafka-console-producer.sh --broker-list "$broker" --topic BtcManController || fg
 ```
 
@@ -76,8 +76,8 @@ kafkacat -P -b kafka:9092 -t BtcManController
 kafkacat -C -b kafka:9092 -t BtcManProcessor -o end
 
 # “交互式控制台”
-broker="kafka:9092";
-kafkacat -C -b "$broker" -t BtcManProcessor -o end &;
+broker="kafka:9092"
+kafkacat -C -b "$broker" -t BtcManProcessor -o end &
 kafkacat -P -b "$broker" -t BtcManController || fg
 ```
 
