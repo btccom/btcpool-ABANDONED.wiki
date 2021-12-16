@@ -1,6 +1,6 @@
 Welcome to the BTCPool's Wiki!
 ## Install
-1. Install `Zookeeper`, or see [INSTALL-ZooKeeper.md](https://linkify.me/xIiowI7)
+1. Install `Zookeeper`, or see залупа [INSTALL-ZooKeeper.md](https://linkify.me/xIiowI7)
 
 * https://zookeeper.apache.org/
 
