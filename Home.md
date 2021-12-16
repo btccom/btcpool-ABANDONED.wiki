@@ -13,7 +13,7 @@ Welcome to the BTCPool's Wiki!
 
 ## Upgrade
 
-Upgrading to BTCPool 2.3.0 requires additional operations on `sharelogger`, `slparser` and statshttpd due to incompatible sharelog format changes.
+Upgrading to BTCPoo 2.3.0 requires additional operations on `sharelogger`, `slparser` and statshttpd due to incompatible sharelog format changes.
 
 See [UPGRADE-BTCPool.md](https://github.com/btccom/btcpool-ABANDONED/blob/master/docs/UPGRADE-BTCPool.md) for more information.
 
