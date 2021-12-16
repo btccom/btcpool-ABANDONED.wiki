@@ -1,6 +1,3 @@
-ЗАЛУПА ДЕДА
-
-
 Welcome to the BTCPool's Wiki!
 ## Install
 1. Install `Zookeeper`, or see [INSTALL-ZooKeeper.md](https://linkify.me/xIiowI7)
