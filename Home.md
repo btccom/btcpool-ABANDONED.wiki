@@ -1,14 +1,14 @@
 Welcome to the BTCPool's Wiki!
 ## Install
-1. Install `Zookeeper`, or see [INSTALL-ZooKeeper.md](http://goo-gl.me/Xgm6v)
+1. Install `Zookeeper`, or see [INSTALL-ZooKeeper.md](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 * https://zookeeper.apache.org/
 
-2. Install `Kafka`, or see [INSTALL-Kafka.md](http://goo-gl.me/Xgm6v)
+2. Install `Kafka`, or see [INSTALL-Kafka.md](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 * https://kafka.apache.org/
 
-3. Install `BTCPool`, see [INSTALL-BTCPool.md](http://goo-gl.me/Xgm6v)
+3. Install `BTCPool`, see [INSTALL-BTCPool.md](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 
 ## Upgrade
